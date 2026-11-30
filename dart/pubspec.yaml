@@ -1,0 +1,16 @@
+name: apiverve_weatherforecast
+description: "Weather is a current weather API that reports conditions for any city name or zip code: real-time temperature and wind speed with compass direction, in both metric and imperial units, with the location's coordinates, time zone and local time, day or night, and a UV risk level. Paid plans add a 7-day forecast with daily highs, lows, rain chance and conditions for the week ahead, and an optional hourly forecast."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/weatherforecast?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/weatherforecast-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
